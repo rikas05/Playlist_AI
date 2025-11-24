@@ -1,0 +1,11 @@
+
+langchain
+requests
+pydantic
+typing-extensions
+langchain-core
+google-api-python-client
+python-dotenv
+flask
+flask-cors
+langchain-community

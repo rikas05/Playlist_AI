@@ -1,0 +1,54 @@
+{
+  "topic": "datascience",
+  "proficiency": "",
+  "recommendations": {
+    "1": [
+      {
+        "videoId": "placeholder_1",
+        "title": "No videos found for: Fundamentals and Core Concepts",
+        "channelTitle": "System",
+        "viewCount": "0",
+        "likeCount": "0",
+        "publishedAt": "2024-01-01T00:00:00Z",
+        "step_title": "Fundamentals and Core Concepts",
+        "step_description": "Master the foundational concepts and terminology"
+      }
+    ],
+    "2": [
+      {
+        "videoId": "placeholder_2",
+        "title": "No videos found for: Hands-on Practice",
+        "channelTitle": "System",
+        "viewCount": "0",
+        "likeCount": "0",
+        "publishedAt": "2024-01-01T00:00:00Z",
+        "step_title": "Hands-on Practice",
+        "step_description": "Build small projects to reinforce learning"
+      }
+    ],
+    "3": [
+      {
+        "videoId": "placeholder_3",
+        "title": "No videos found for: Advanced Topics",
+        "channelTitle": "System",
+        "viewCount": "0",
+        "likeCount": "0",
+        "publishedAt": "2024-01-01T00:00:00Z",
+        "step_title": "Advanced Topics",
+        "step_description": "Explore intermediate and advanced concepts"
+      }
+    ],
+    "4": [
+      {
+        "videoId": "placeholder_4",
+        "title": "No videos found for: Capstone Project",
+        "channelTitle": "System",
+        "viewCount": "0",
+        "likeCount": "0",
+        "publishedAt": "2024-01-01T00:00:00Z",
+        "step_title": "Capstone Project",
+        "step_description": "Build a comprehensive project showcasing your skills"
+      }
+    ]
+  }
+}
